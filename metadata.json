@@ -1,0 +1,6 @@
+{
+  "name": "2D Side-Scrolling Tribal Arcade",
+  "description": "An arcade-style side-scrolling platformer action game where you select a character from one of five distinct tribes (Human, Elf, Dwarf, Demon, Slime) to battle through 5 epic stages, each with unique boss fights and story content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
